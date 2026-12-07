@@ -1,0 +1,103 @@
+﻿    Starting sequence Fri Dec 04 17:18:40 2026
+     
+  Instrument Name: GCMS
+    Sequence File: D:\MassHunter\GCMS\1\sequence\261204 Kong.sequence.xml
+          Comment: TEST
+         Operator:  
+        Data Path: D:\MassHunter\GCMS\1\data\MCPD Aug2019\Trial\
+
+    Line  Type          Vials    DataFile                       Sample Name
+    -----------------------------------------------------------------------
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay.M
+      1) Blank            1      dcm blank 1            BLANK 1                  
+      2) Blank            1      dcm blank 2            BLANK 2                  
+      3) Blank            2      phenol hc              phenol HC                
+      4) Blank            1      dcm3                   Solv blank               
+      5) Sample           2      phenol hc (d)          phenol HC                
+      6) Blank            1      dcm4                   Solv blank               
+      7) Sample           3      phenol mc              phenol MC                
+      8) Blank            1      dcm5                   Solv blank               
+      9) Sample           3      phenol mc (d)          phenol MC                
+     10) Blank            1      dcm6                   Solv blank               
+     11) Sample           4      phenol lc              phenol LC                
+     12) Blank            1      dcm7                   blank                    
+     13) Sample           4      phenol lc (d)          phenol LC                
+     14) Blank            1      dcm8                   blank                    
+     15) Sample           5      toluene                toluene                  
+     16) Blank            1      dcm9                   blank                    
+     17) Sample           5      toluene (d)            toluene                  
+     18) Blank            1      dcm10                   blank                   
+     19) Sample           6      101                    101                      
+     20) Blank            1      dcm11                  blank                    
+     21) Sample           6      101(d)                 101                      
+     22) Blank            1      dcm12                  blank                    
+     23) Sample           7      102                    102                      
+     24) Blank            1      dcm13                  blank                    
+     25) Sample           7      102(d)                 102                      
+     26) Blank            1      dcm14                  blank                    
+     27) Sample           8      103                    103                      
+     28) Blank            1      dcm15                  blank                    
+     29) Sample           8      103(d)                 103                      
+     30) Blank            1      dcm16                  blank                    
+     31) Sample           9      104                    104                      
+     32) Blank            1      dcm 17                 blank                    
+     33) Sample           9      104(d)                 104                      
+     34) Blank            1      dcm18                  blank                    
+     35) Sample          10      105                    105                      
+     36) Blank            1      dcm19                   blank                   
+     37) Sample          10      105(d)                 105                      
+     38) Blank            1      dcm20                  blank                    
+     39) Sample          11      106                    106                      
+     40) Blank            1      dcm21                  blank                    
+     41) Sample          11      106(d)                 106                      
+     42) Blank            1      dcm22                  blank                    
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay_toluene test.M
+     43) Sample          12      107                    107                      
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay.M
+     44) Blank            1      dcm23                  blank                    
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay_toluene test.M
+     45) Sample          12      107(d)                 107                      
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay.M
+     46) Blank            1      dcm24                  blank                    
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay_toluene test.M
+     47) Sample          13      108                    108                      
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay.M
+     48) Blank            1      dcm25                  blank                    
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay_toluene test.M
+     49) Sample          13      108(d)                 108                      
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: 260930_BIO OIL_TEST_2min solv delay.M
+     50) Blank            1      dcm26                  blank                    
+     51) Sample          14      109                    109                      
+     52) Blank            1      dcm27                  blank                    
+     53) Sample          14      109(d)                 109                      
+     54) Blank            1      dcm28                  blank                    
+     55) Sample          15      110                    110                      
+     56) Blank            1      dcm29                  blank                    
+     57) Sample          15      110(d)                 110                      
+     58) Blank           16      hex1                   wash                     
+     59) Sample          16      hex2                   wash                     
+     
+    Acquisition Method Path: D:\MassHunter\GCMS\1\methods\
+    Acquisition Method File: MCPD_Cooldown_no tray.M
+     60) Blank           16      cd1                    cd                       
+     
+    Sequence completed Mon Dec 07 05:16:43 2026
+     
+      D:\MassHunter\GCMS\1\data\Kong\261204\2026 Dec 04 1718 Sequence Log .LOG

@@ -1,0 +1,62 @@
+﻿Starting sequence Fri Dec 04 17:18:40 2026
+_seqline	_dataname$	_alsbottle	_alsbottle2	_methpath$	_methfile$	_datapath$	_datafile$	_runtype$	_levelid$	_multiplr	_miscinfo$	_sampamt	_injvol	_injvol2	_expbarcode$	_expbarcode2$	_pretreatpath$	_pretreatfile$	_traypicked	_balanceoverride	_damethodpathname$	_damethodfilename$	_dareportpath$	_sampleinformation$	_istdamt	_keyword$	_keywordstring$	_matrixspikegroup$	_samplegroup$	_samplingdatetime	_samplingtime	_totalsampleamount	
+1	BLANK 1	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm blank 1.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+2	BLANK 2	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm blank 2.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+3	phenol HC	2	2	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol hc.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+4	Solv blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm3.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+5	phenol HC	2	2	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol hc (d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+6	Solv blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm4.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+7	phenol MC	3	3	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol mc.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+8	Solv blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm5.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+9	phenol MC	3	3	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol mc (d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+10	Solv blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm6.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+11	phenol LC	4	4	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol lc.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+12	blank 	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm7.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+13	phenol LC	4	4	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	phenol lc (d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+14	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm8.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+15	toluene	5	5	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	toluene.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+16	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm9.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+17	toluene	5	5	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	toluene (d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+18	 blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm10.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+19	101	6	6	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	101.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+20	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm11.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+21	101	6	6	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	101(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+22	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm12.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+23	102	7	7	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	102 .D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+24	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm13.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+25	102	7	7	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	102(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+26	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm14.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+27	103	8	8	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	103.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+28	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm15.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+29	103	8	8	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	103(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+30	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm16.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+31	104	9	9	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	104.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+32	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm 17.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+33	104	9	9	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	104(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+34	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm18.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+35	105	10	10	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	105.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+36	 blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm19.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+37	105	10	10	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	105(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+38	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm20.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+39	106	11	11	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	106.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+40	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm21.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+41	106	11	11	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	106(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+42	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm22.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+43	107	12	12	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay_toluene test.M	D:\MassHunter\GCMS\1\data\Kong\261204\	107.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+44	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm23.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+45	107	12	12	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay_toluene test.M	D:\MassHunter\GCMS\1\data\Kong\261204\	107(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+46	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm24.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+47	108	13	13	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay_toluene test.M	D:\MassHunter\GCMS\1\data\Kong\261204\	108.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+48	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm25.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+49	108	13	13	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay_toluene test.M	D:\MassHunter\GCMS\1\data\Kong\261204\	108(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+50	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm26.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+51	109	14	14	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	109.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+52	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm27.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+53	109	14	14	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	109(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+54	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm28.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+55	110	15	15	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	110.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+56	blank	1	1	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	dcm29.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+57	110	15	15	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	110(d).D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+58	wash	16	16	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	hex1.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+59	wash	16	16	D:\MassHunter\GCMS\1\methods\	260930_BIO OIL_TEST_2min solv delay.M	D:\MassHunter\GCMS\1\data\Kong\261204\	hex2.D	Sample		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
+60	cd	16	16	D:\MassHunter\GCMS\1\methods\	MCPD_Cooldown_no tray.M	D:\MassHunter\GCMS\1\data\Kong\261204\	cd1.D	Blank		1		0	0	0			D:\MassHunter\GCMS\1\Pretreat\			0					0						0	0	
